@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "dfmgate": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://api.dfmgate.com/mcp",
+        "--header",
+        "X-API-Key:${DFMGATE_API_KEY}"
+      ],
+      "env": {
+        "DFMGATE_API_KEY": "YOUR_DFMGATE_API_KEY"
+      }
+    }
+  }
+}

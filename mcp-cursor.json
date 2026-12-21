@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "dfmgate": {
+      "url": "https://api.dfmgate.com/mcp",
+      "headers": {
+        "X-API-Key": "YOUR_DFMGATE_API_KEY"
+      }
+    }
+  }
+}
